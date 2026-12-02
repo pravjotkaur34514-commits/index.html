@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pravjot Kaur | Psychology Portfolio</title>
+<style>
+  :root {
+    --navy: #20384a;
+    --teal: #568985;
+    --pale: #eaf0f0;
+    --line: #d8e0e2;
+    --ink: #29333c;
+    --muted: #718087;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px;
+    background: #f2f4f5;
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.45;
+  }
+  .page {
+    width: min(210mm, 100%);
+    min-height: 297mm;
+    margin: 0 auto 28px;
+    padding: 15mm 16mm 18mm;
+    background: #fff;
+    box-shadow: 0 3px 18px rgba(25, 45, 55, .10);
+    position: relative;
+  }
+  .eyebrow {
+    margin: 0 0 22px;
+    color: var(--teal);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 0;
+    color: var(--navy);
+    font-size: clamp(34px, 5vw, 43px);
+    line-height: 1.12;
+    text-align: center;
+  }
+  .subtitle {
+    margin: 10px 0 18px;
+    color: var(--teal);
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+  }
+  .contact {
+    display: grid;
+    grid-template-columns: 1fr .75fr 1.35fr;
+    gap: 12px;
+    padding: 12px 14px;
+    background: var(--pale);
+    border: 1px solid var(--line);
+    font-size: 12px;
+  }
+  .contact strong { display: block; margin-bottom: 2px; color: var(--navy); }
+  section { margin-top: 19px; }
+  h2 {
+    margin: 0 0 8px;
+    color: var(--navy);
+    font-size: 17px;
+    line-height: 1.25;
+    text-transform: uppercase;
+  }
+  p { margin: 0; font-size: 13px; }
+  .education {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+  .education td {
+    border: 1px solid var(--line);
+    padding: 7px 10px;
+    vertical-align: top;
+  }
+  .education td:last-child { width: 29%; }
+  .education strong { display: block; color: var(--ink); }
+  .muted { color: var(--muted); }
+  .practical-title { margin-bottom: 3px; font-size: 13px; font-weight: 700; }
+  .page-heading {
+    margin: 0;
+    color: var(--navy);
+    font-size: clamp(27px, 4.5vw, 36px);
+    line-height: 1.12;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .intro {
+    margin: 8px 0 18px;
+    color: var(--teal);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid var(--line);
+    border-left: 1px solid var(--line);
+  }
+  .skills div {
+    min-height: 37px;
+    display: grid;
+    place-items: center;
+    padding: 8px;
+    background: var(--pale);
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    color: var(--teal);
+    font-size: 12.5px;
+    font-weight: 700;
+    text-align: center;
+  }
+  ul {
+    margin: 4px 0 0;
+    padding-left: 17px;
+    font-size: 13px;
+  }
+  li { margin: 3px 0; }
+  .goals li { margin: 6px 0; }
+  .approach {
+    margin-top: 18px;
+    padding: 11px 14px;
+    background: var(--pale);
+    border: 1px solid var(--line);
+    text-align: center;
+    font-size: 13px;
+  }
+  .approach strong {
+    display: block;
+    color: var(--navy);
+    text-transform: uppercase;
+  }
+  footer {
+    position: absolute;
+    right: 16mm;
+    bottom: 9mm;
+    left: 16mm;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 6px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 9px;
+    text-transform: uppercase;
+  }
+  @media (max-width: 560px) {
+    body { padding: 0; background: white; }
+    .page { min-height: auto; margin: 0; padding: 28px 20px 55px; box-shadow: none; }
+    .contact { grid-template-columns: 1fr; gap: 9px; }
+    .education td { padding: 7px 6px; }
+    footer { position: static; margin-top: 45px; }
+  }
+  @media print {
+    body { padding: 0; background: white; }
+    .page { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; page-break-after: always; break-after: page; }
+    .page:last-child { page-break-after: auto; break-after: auto; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <article class="page">
+    <p class="eyebrow">Psychology Portfolio</p>
+    <header>
+      <h1>Pravjot Kaur</h1>
+      <p class="subtitle">BA (Hons.) Psychology with Research | First-year undergraduate</p>
+      <div class="contact">
+        <div><strong>Email</strong>pravjotkaur34514@gmail.com</div>
+        <div><strong>Phone</strong>9478034514</div>
+        <div><strong>University</strong>Lovely Professional University, Jalandhar</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>I am an ambivert and a first-year psychology student with a genuine curiosity about human behaviour. I chose psychology because I want to understand people more deeply—their feelings, actions, and the ways they respond to different situations. I also enjoy crafting, which gives me an opportunity to express my creativity.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <table class="education">
+        <tbody>
+          <tr>
+            <td><strong>BA (Hons.) Psychology with Research</strong>Lovely Professional University, Jalandhar</td>
+            <td><strong>Current</strong>First year, first semester</td>
+          </tr>
+          <tr>
+            <td><strong>Class 12 — PCB</strong>Saraswati Convent School, Bhatinda</td>
+            <td><strong>2026</strong><span class="muted">80%</span></td>
+          </tr>
+          <tr>
+            <td><strong>Class 10</strong>Saraswati Convent School, Bhatinda</td>
+            <td><strong>2024</strong><span class="muted">86%</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Career Direction</h2>
+      <p>My current interest is counselling psychology. I am also open to exploring other branches of psychology before deciding on a long-term specialisation. At this stage, my priority is to build a strong academic foundation and gain a broader understanding of the field.</p>
+    </section>
+
+    <section>
+      <h2>Academic &amp; Practical Exposure</h2>
+      <p class="practical-title">PGI Memory Scale — classroom practical</p>
+      <p>Participated in an introductory classroom practical involving the PGI Memory Scale, providing initial exposure to psychological assessment in an academic setting.</p>
+    </section>
+
+    <footer><span>Pravjot Kaur | Psychology Portfolio</span><span>1</span></footer>
+  </article>
+
+  <article class="page">
+    <header>
+      <h1 class="page-heading">Learning, Skills &amp; Development</h1>
+      <p class="intro">A snapshot of the abilities I am developing, activities I have participated in, and the direction in which I hope to grow.</p>
+    </header>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>Communication</div><div>Active listening</div>
+        <div>Observation</div><div>Creativity</div>
+        <div>Teamwork</div><div>Critical thinking</div>
+        <div>Time management</div><div>Problem-solving</div>
+        <div>Public speaking</div><div>Basic computer skills</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Achievements &amp; Extracurricular Activities</h2>
+      <ul>
+        <li>Participated as a basketball player during school.</li>
+        <li>Earned a certificate in Under-19 Girls district-level softball.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Interests &amp; Developing Research Curiosity</h2>
+      <p>I am interested in understanding human feelings, behaviour, and how people act and respond in different situations. My specific research interests are still developing as I continue learning about psychology and its different areas. Outside academics, I enjoy crafting.</p>
+    </section>
+
+    <section>
+      <h2>Future Goals</h2>
+      <ul class="goals">
+        <li>Explore different branches of psychology before choosing a specialisation.</li>
+        <li>Strengthen my foundational knowledge of psychological concepts.</li>
+        <li>Seek suitable opportunities for practical learning and exposure.</li>
+        <li>Build familiarity with psychological research and assessment.</li>
+        <li>Continue exploring counselling psychology as a possible career direction.</li>
+      </ul>
+    </section>
+
+    <div class="approach">
+      <strong>My Approach</strong>
+      Stay curious. Keep learning. Understand people with empathy and an open mind.
+    </div>
+
+    <footer><span>Pravjot Kaur | Psychology Portfolio</span><span>2</span></footer>
+  </article>
+</main>
+</body>
+</html>
